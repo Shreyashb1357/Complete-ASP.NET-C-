@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Change output type to Exe (since this is a console app) -->
+    <OutputType>Exe</OutputType>
+
+    <!-- Use latest LTS or supported framework -->
+    <TargetFramework>net9.0</TargetFramework>
+
+    <!-- Optional: enable implicit usings and nullable reference checking -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- Optional: assembly name -->
+    <AssemblyName>Hospital</AssemblyName>
+  </PropertyGroup>
+
+</Project>
